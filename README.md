@@ -72,7 +72,7 @@ Replicate lets you run machine learning models in the cloud with a simple API. T
 
 Everything profiled for Replicate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/replicate/](https://apis.io/providers/replicate/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (15)
 
 - [Replicate Accounts API](https://apis.io/apis/replicate/replicate-accounts-api/) — The Accounts API from Replicate — 1 operation(s) for accounts.
 - [Replicate Cancel API](https://apis.io/apis/replicate/replicate-cancel-api/) — The Cancel API from Replicate — 2 operation(s) for cancel.
@@ -85,6 +85,10 @@ Everything profiled for Replicate is published on APIs.io rather than in this re
 - [Replicate Secrets API](https://apis.io/apis/replicate/replicate-secrets-api/) — The Secrets API from Replicate — 1 operation(s) for secrets.
 - [Replicate Training API](https://apis.io/apis/replicate/replicate-training-api/) — The Training API from Replicate — 2 operation(s) for training.
 - [Replicate Trainings API](https://apis.io/apis/replicate/replicate-trainings-api/) — The Trainings API from Replicate — 1 operation(s) for trainings.
+- [Replicate Account API](https://apis.io/apis/replicate/replicate-account-api/) — The Account API from Replicate, for account.
+- [Replicate Files API](https://apis.io/apis/replicate/replicate-files-api/) — The Files API from Replicate, for files.
+- [Replicate Search API](https://apis.io/apis/replicate/replicate-search-api/) — The Search API from Replicate, for search.
+- [Replicate Webhooks API](https://apis.io/apis/replicate/replicate-webhooks-api/) — The Webhooks API from Replicate, for webhooks.
 
 ### Published properties
 
@@ -105,11 +109,12 @@ Multi-step workflows that chain operations into a business task.
 - [Replicate Start a Training and Poll Until Complete](https://apis.io/arazzos/replicate/replicate-train-model-and-poll-workflow/)
 - [Replicate Fetch Webhook Secret and Run a Webhook Prediction](https://apis.io/arazzos/replicate/replicate-webhook-secured-predict-workflow/)
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Replicate Streaming and Webhooks API](https://apis.io/asyncapis/replicate/replicate-asyncapi/)
+- [Replicate Webhooks](https://apis.io/asyncapis/replicate/replicate-webhooks/)
 
 #### Event channels (2)
 
@@ -117,12 +122,6 @@ Individual events and webhooks the provider emits.
 
 - [predictions.stream](https://apis.io/channels/replicate/predictions-stream/)
 - [webhooks.prediction](https://apis.io/channels/replicate/webhooks-prediction/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/replicate/](https://apis.io/graphqls/replicate/replicate-graphql/)
 
 #### MCP servers (2)
 
@@ -208,6 +207,23 @@ Postman and Open Collection request collections.
 - [Replicate Accounts Webhooks API](https://apis.io/collections/replicate/open-replicate-webhooks-api/)
 - [Replicate](https://apis.io/collections/replicate/postman-replicate/)
 
+#### Overlays (12)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Replicate Accounts Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-accounts-api-phrasing-overlay/)
+- [Replicate Cancel Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-cancel-api-phrasing-overlay/)
+- [Replicate Collections Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-collections-api-phrasing-overlay/)
+- [Replicate Deployments Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-deployments-api-phrasing-overlay/)
+- [Replicate Hardware Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-hardware-api-phrasing-overlay/)
+- [Replicate Model Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-model-api-phrasing-overlay/)
+- [Replicate Models Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-models-api-phrasing-overlay/)
+- [Replicate Openapi Overlay](https://apis.io/overlays/replicate/replicate-openapi-overlay/)
+- [Replicate Predictions Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-predictions-api-phrasing-overlay/)
+- [Replicate Secrets Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-secrets-api-phrasing-overlay/)
+- [Replicate Training Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-training-api-phrasing-overlay/)
+- [Replicate Trainings Api Phrasing Overlay](https://apis.io/overlays/replicate/replicate-trainings-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -247,7 +263,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://replicate.com)
 - [Documentation](https://replicate.com/docs)
+- [Getting started](https://replicate.com/docs/topics/webhooks/setup-webhook)
 - [Pricing](https://replicate.com/pricing)
+- [Support](https://replicate.com/support)
 - [Changelog](https://replicate.com/changelog)
 - [Blog](https://replicate.com/blog)
 - [Terms of service](https://replicate.com/terms)
@@ -257,18 +275,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 64.8 |
+| Contract quality | 69.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 42.1 |
-| Developer ergonomics | 51.7 |
-| Access clarity | 69.7 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 55.2 |
+| Access clarity | 83.0 |
 
-**Agent readiness 49.8** — agent-ready (gated down from agent-native)
+**Agent readiness 52.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -279,12 +297,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -293,8 +311,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/replicate/](https://apis.io/providers/replicate/).
 
