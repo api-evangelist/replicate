@@ -72,18 +72,13 @@ Replicate lets you run machine learning models in the cloud with a simple API. T
 
 Everything profiled for Replicate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/replicate/](https://apis.io/providers/replicate/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (10)
 
-- [Replicate Accounts API](https://apis.io/apis/replicate/replicate-accounts-api/) — The Accounts API from Replicate — 1 operation(s) for accounts.
-- [Replicate Cancel API](https://apis.io/apis/replicate/replicate-cancel-api/) — The Cancel API from Replicate — 2 operation(s) for cancel.
 - [Replicate Collections API](https://apis.io/apis/replicate/replicate-collections-api/) — The Collections API from Replicate — 2 operation(s) for collections.
 - [Replicate Deployments API](https://apis.io/apis/replicate/replicate-deployments-api/) — The Deployments API from Replicate — 3 operation(s) for deployments.
 - [Replicate Hardware API](https://apis.io/apis/replicate/replicate-hardware-api/) — The Hardware API from Replicate — 1 operation(s) for hardware.
-- [Replicate Model API](https://apis.io/apis/replicate/replicate-model-api/) — The Model API from Replicate — 5 operation(s) for model.
 - [Replicate Models API](https://apis.io/apis/replicate/replicate-models-api/) — The Models API from Replicate — 1 operation(s) for models.
 - [Replicate Predictions API](https://apis.io/apis/replicate/replicate-predictions-api/) — The Predictions API from Replicate — 5 operation(s) for predictions.
-- [Replicate Secrets API](https://apis.io/apis/replicate/replicate-secrets-api/) — The Secrets API from Replicate — 1 operation(s) for secrets.
-- [Replicate Training API](https://apis.io/apis/replicate/replicate-training-api/) — The Training API from Replicate — 2 operation(s) for training.
 - [Replicate Trainings API](https://apis.io/apis/replicate/replicate-trainings-api/) — The Trainings API from Replicate — 1 operation(s) for trainings.
 - [Replicate Account API](https://apis.io/apis/replicate/replicate-account-api/) — The Account API from Replicate, for account.
 - [Replicate Files API](https://apis.io/apis/replicate/replicate-files-api/) — The Files API from Replicate, for files.
@@ -148,15 +143,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Replicate Agentic Access](https://apis.io/agentic-access/replicate/replicate-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Replicate Model](https://apis.io/schemas/replicate/replicate-model/)
 - [Replicate Prediction](https://apis.io/schemas/replicate/replicate-prediction/)
+- [schemas_file_response](https://apis.io/schemas/replicate/replicate-schemas-file-response/)
+- [schemas_model_response](https://apis.io/schemas/replicate/replicate-schemas-model-response/)
 - [schemas_prediction_request](https://apis.io/schemas/replicate/replicate-schemas-prediction-request/)
+- [schemas_prediction_response](https://apis.io/schemas/replicate/replicate-schemas-prediction-response/)
+- [schemas_search_response](https://apis.io/schemas/replicate/replicate-schemas-search-response/)
 - [schemas_training_request](https://apis.io/schemas/replicate/replicate-schemas-training-request/)
+- [schemas_training_response](https://apis.io/schemas/replicate/replicate-schemas-training-response/)
 - [schemas_version_prediction_request](https://apis.io/schemas/replicate/replicate-schemas-version-prediction-request/)
+- [schemas_version_response](https://apis.io/schemas/replicate/replicate-schemas-version-response/)
 
 #### JSON Structure (2)
 
